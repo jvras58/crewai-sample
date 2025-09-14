@@ -1,0 +1,20 @@
+[project]
+name = "health-startup-catalog"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["crewai>=0.186.1", "langchain>=0.3.27", "python-dotenv>=1.1.1"]
+
+[dependency-groups]
+dev = ["ruff"]
+
+[tool.ruff]
+line-length = 88
+select = ["E", "F", "I", "W", "UP", "B", "SIM"]
+
+[tool.setuptools]
+packages = ["app", "config", "services", "utils"]
+
+[project.scripts]
+agent = "app.main:main"

@@ -1,0 +1,7 @@
+services:
+  app:
+    image: sample_test:latest
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
